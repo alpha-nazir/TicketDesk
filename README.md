@@ -15,13 +15,19 @@ A full-stack helpdesk where **customers** raise support tickets, **agents** reso
 
 ## Screenshots
 
-| Customer: ticket thread | Agent: dashboard |
-|---|---|
-| ![Customer ticket thread](screenshots\Customer ticket thread.png) | ![Agent dashboard](screenshots\Agent dashboard.png) |
+### Customer ticket thread
+<img src="screenshots/Customer ticket thread.png" width="100%" alt="Customer ticket thread">
 
-| Admin: assign and manage | Admin: analytics |
-|---|---|
-| ![Admin ticket view](screenshots\Admin assign and manage.png) | ![Analytics](screenshots\Admin analytics.png) |
+### Agent dashboard
+<img src="screenshots/Agent dashboard.png" width="100%" alt="Agent dashboard">
+
+### Admin assign and manage
+<img src="screenshots/Admin assign and manage.png" width="100%" alt="Admin assign and manage">
+
+### Admin analytics
+<img src="screenshots/Admin analytics.png" width="100%" alt="Admin analytics">
+
+### AI Job Assistant
 
 ## Features
 
