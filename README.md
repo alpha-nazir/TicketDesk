@@ -2,7 +2,7 @@
 
 A full-stack helpdesk where **customers** raise support tickets, **agents** resolve them, and **admins** assign work and track performance. It has live updates, SLA tracking and optional AI assistance.
 
-**Live demo:** https://YOUR-APP.vercel.app
+**Live demo:** https://ticket-desk-eosin.vercel.app
 **Demo accounts:** use the one-click buttons on the login page, or sign in with the password `Demo@123`.
 
 | Role | Email |
@@ -17,11 +17,11 @@ A full-stack helpdesk where **customers** raise support tickets, **agents** reso
 
 | Customer: ticket thread | Agent: dashboard |
 |---|---|
-| ![Customer ticket thread](docs/screenshots/customer-ticket.png) | ![Agent dashboard](docs/screenshots/agent-dashboard.png) |
+| ![Customer ticket thread](screenshots\Customer ticket thread.png) | ![Agent dashboard](screenshots\Agent dashboard.png) |
 
 | Admin: assign and manage | Admin: analytics |
 |---|---|
-| ![Admin ticket view](docs/screenshots/admin-ticket.png) | ![Analytics](docs/screenshots/admin-analytics.png) |
+| ![Admin ticket view](screenshots\Admin assign and manage.png) | ![Analytics](screenshots\Admin analytics.png) |
 
 ## Features
 
